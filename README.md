@@ -493,8 +493,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **AMAN**
 
-- GitHub: [@AMAN6921](https://github.com/AMAN6921)
-- Project: [SikhshaBox](https://github.com/AMAN6921/SikhshaBox-Lightweight-OS-Virtualization-For-Affordable-Education-Labs)
+- GitHub:  [Muskaan](https://github.com/MuskaanPant)
+- Project: [SikhshaBox](https://github.com/MuskaanPant/SikhshaBox-Lightweight-OS-Virtualization-For-Affordable-Education-Labs)
 
 ## 🙏 Acknowledgments
 
@@ -515,7 +515,5 @@ If you find SikhshaBox useful, please consider giving it a star! It helps us rea
 **Made with ❤️ for Education**
 
 *Empowering the next generation of developers, one container at a time*
-
-[![Star on GitHub](https://img.shields.io/github/stars/AMAN6921/SikhshaBox-Lightweight-OS-Virtualization-For-Affordable-Education-Labs?style=social)](https://github.com/AMAN6921/SikhshaBox-Lightweight-OS-Virtualization-For-Affordable-Education-Labs)
 
 </div>
